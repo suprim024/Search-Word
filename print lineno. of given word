@@ -1,0 +1,12 @@
+with open("donkey.txt", "r") as file:
+    lines = file.readlines()
+    
+lineno=1    
+for l in lines:
+    if("hii" in l):
+        print(f"{lineno}")
+        break
+    lineno+=1
+        
+else:
+    print("No 'l' found in the file.")    
